@@ -1,0 +1,26 @@
+# --- Large assets (not tracked on GitHub) ---
+data/
+models/
+*.pth
+
+# Presentation & report (excluded per request)
+Melanoma_Detection_Presentation.pptx
+melanoma_classification.pdf
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# --- Node / frontend ---
+node_modules/
+dist/
+.vite/
+
+# --- OS / editor ---
+.DS_Store
+.idea/
+.vscode/
+*.log
